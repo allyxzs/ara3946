@@ -1,0 +1,10 @@
+name: ara3946
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Insurance Scenarios — local scenario simulator for personal insurance with side-by-side comparison and charts (ARA 3946, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3946:
+    main: src/main.cr
